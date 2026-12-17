@@ -1,4 +1,36 @@
+@charset "UTF-8";
 * {
   margin: 0;
   padding: 0;
+  border-sizing: border-box;
+}
+
+:root {
+  --yellow:#F4D04E;
+  --gray-950:#111111;
+  --gray-500:#6B6B6B;
+  --white:#fff;
+  --txt-bold: "Figtree Bold";
+  --txt-medium: "Figtree Medium";
+  --txt-1: 24px;
+  --txt-2: 16px;
+  --txt-3: 14px;
+}
+
+@fonе-face {
+  font-family: "Figtree Bold";
+  src: url(../fonts/Figtree-ExtraBold.ttf) format(truetype);
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@fonе-face {
+  font-family: "Figtree Medium";
+  src: url(../fonts/Figtree-Medium.ttf) format(truetype);
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+body {
+  background-color: var(--yellow);
 }
