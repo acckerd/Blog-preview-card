@@ -1,0 +1,36 @@
+.card-box
+    &__text-box
+        display: flex
+        flex-direction: column
+        gap: 12px
+    &__text-1-box
+        background-color: var(--yellow)
+        border-radius: 4px
+        max-width: 5.125rem
+        display: flex
+        justify-content: center
+    &__text-1,
+    &__text-2,
+    &__user-name
+        font-size: var(--txt-3)
+    &__text-3
+        font-size: var(--txt-2)
+    &__text-1,
+    &__user-name
+        font-family: var(--txt-bold)
+    &__text-2,
+    &__text-3
+        font-family: var(--txt-medium)
+    &__text-1,
+    &__text-2,
+    &__user-name
+        color: var(--gray-950)
+    &__text-3
+        color: var(--gray-500)
+    &__title
+        font-family: var(--txt-bold)
+        font-size: var(--txt-1)
+        color: var(--gray-950)
+        transition: color 0.25s ease
+    &:hover &__title
+        color: var(--yellow)
