@@ -23,9 +23,9 @@
   --white:#fff;
   --txt-bold: "Figtree Bold";
   --txt-medium: "Figtree Medium";
-  --txt-1: 24px;
-  --txt-2: 16px;
-  --txt-3: 14px;
+  --txt-1: 1.5rem;
+  --txt-2: 1rem;
+  --txt-3: 0.875rem;
 }
 
 .card-box__text-box {
@@ -104,4 +104,20 @@ main {
 }
 .card-box__blog-img {
   max-inline-size: 21rem;
+}
+
+@media (max-width: 480px) {
+  .card-box {
+    max-inline-size: 87%;
+    height: auto;
+  }
+  .card-box__text-1, .card-box__text-2 {
+    font-size: 0.75rem;
+  }
+  .card-box__title {
+    font-size: 1.25rem;
+  }
+  .card-box__text-3, .card-box__user-name {
+    font-size: 0.875rem;
+  }
 }
