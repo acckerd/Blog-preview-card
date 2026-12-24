@@ -31,7 +31,7 @@
 .card-box__text-box {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 0.75rem;
   line-height: 150%;
 }
 .card-box__text-1-box {
@@ -53,7 +53,7 @@
 .card-box__text-2, .card-box__text-3 {
   font-family: var(--txt-medium);
 }
-.card-box__text-1, .card-box__text-2, .card-box__user-name {
+.card-box__text-1, .card-box__text-2, .card-box__user-name, .card-box__title {
   color: var(--gray-950);
 }
 .card-box__text-3 {
@@ -62,7 +62,6 @@
 .card-box__title {
   font-family: var(--txt-bold);
   font-size: var(--txt-1);
-  color: var(--gray-950);
   transition: color 0.25s ease;
 }
 .card-box:hover .card-box__title {
