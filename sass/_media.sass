@@ -1,5 +1,5 @@
 .card-box
-    @media (max-width: 480px)
+    @media (max-width: 30em)
         max-inline-size: 87%
         height: auto
         &__text-1,
@@ -10,3 +10,7 @@
         &__text-3,
         &__user-name
             font-size: 0.875rem
+    
+@media (prefers-reduced-motion: reduce)
+    *
+        transition-duration: 0.01ms !important
