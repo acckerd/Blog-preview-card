@@ -106,6 +106,15 @@ main {
 .card-box__blog-img {
   max-inline-size: 21rem;
 }
+.card-box__user {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+.card-box__user-photo {
+  width: 2rem;
+  height: 2rem;
+}
 
 @media (max-width: 30em) {
   .card-box {
